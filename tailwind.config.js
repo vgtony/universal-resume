@@ -24,13 +24,13 @@ module.exports = {
     // },
     extend: {
       fontFamily: {
-        "firago": ["FiraGO", ...defaultTheme.fontFamily.sans],
+        "firago": ["Inter", ...defaultTheme.fontFamily.sans],
       },
       fontSize: {
-        sm2: "0.9375rem", // 15px label
-        base: "1rem", // 16px base
-        md: "1.0625rem", // 17px body
-        lg: "1.125rem", // 18px heading
+        sm2: "1rem", // Increased from 15px
+        base: "1.0625rem", // Increased from 16px
+        md: "1.125rem", // Increased from 17px
+        lg: "1.25rem", // Increased from 18px
       },
       lineHeight: {
         snugish: "1.32",
@@ -67,7 +67,8 @@ module.exports = {
           "750": "hsl(214, 17%, 32%)",
           ...defaultTheme.colors.gray
         },
-        link: "#fbf3f3"
+        link: "#fbf3f3",
+        paper: "#F2F0EA"
       },
     },
   },

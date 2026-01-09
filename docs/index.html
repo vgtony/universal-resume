@@ -2,26 +2,38 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="description" content="Front-end and Vue Developer" />
+    <meta name="description" content="Resume of Antonis Vasilakos-Gerakarakos" />
     <meta name="keywords" content="resume,cv,Marko Marković" />
     <meta name="author" content="Marko Marković" />
     <!-- <meta name="robots" content="noindex"> -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <!-- <link rel="preload" href="./fonts/FiraGO-Regular.latin.woff2" as="font" crossorigin="anonymous"> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="./build.css" rel="stylesheet" />
     <title>Antonis Vasilakos-Gerakarakos — Resume</title>
+    <style>
+      @media print {
+        body {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+      }
+    </style>
   </head>
 
-  <body>
+  <body class="bg-paper text-gray-700 font-firago hyphens-manual">
     <main class="font-firago hyphens-manual">
       <!-- Page -->
       <div
-        class="p-6 mx-auto page max-w-2xl print:max-w-letter md:max-w-letter md:h-letter xsm:p-8 sm:p-9 md:p-16 bg-white"
+        class="p-6 mx-auto page max-w-2xl print:max-w-a4 md:max-w-a4 md:h-a4 xsm:p-8 sm:p-9 md:p-16 bg-paper"
       >
         <!-- Name -->
         <div class="flex justify-between">
           <header class="flex items-center mb-6 md:mb-8">
+            <img src="./profile.png" alt="Profile Picture" class="w-40 h-40 object-cover rounded-full mr-5 border-2 border-gray-700">
             <div
               class="initials-container mr-5 text-base leading-none text-white bg-gray-700 font-medium print:bg-black px-3"
               style="
@@ -62,6 +74,15 @@
                       >
                     </a>
                   </li>
+                  <li class="mt-1.5 leading-normal text-gray-700 text-md">
+                    <a href="https://www.linkedin.com/in/antonios-vasilakos-gerakarakos-569299204/" class="group">
+                      LinkedIn Profile
+                      <span
+                        class="inline-block text-gray-550 print:text-black font-normal group-hover:text-gray-700 transition duration-100 ease-in"
+                        >↗</span
+                      >
+                    </a>
+                  </li>
 
                   <li class="mt-1.5 leading-normal text-gray-700 text-md">
                     Nikaia, Greece
@@ -90,18 +111,13 @@
                 ABOUT ME
               </h2>
 
-              <section class="mb-3 break-inside-avoid">
                 <p class="mt-2.1 text-md text-gray-700 leading-normal">
-                  A highly motivated and skilled software engineer with solid
-                  foundations in web development. My academic journey at the
-                  University of Peloponnese, introduced me to a variety of
-                  programming languages. Beyond my formal education, I
-                  independently acquired knowledge in various frameworks and
-                  development methodologies. I am eager to apply my skills and
-                  experience to contribute meaningfully to a dynamic and
-                  growth-oriented company.
+                  I love jumping into new challenges and figuring things out along
+                  the way. I'm a quick learner who takes pride in being reliable
+                  and getting the job done right. Whether I'm working solo or
+                  with a team, I bring a positive attitude and a knack for
+                  solving problems efficiently.
                 </p>
-              </section>
             </div>
           </section>
           <section class="mt-6 first:mt-0">
@@ -116,10 +132,10 @@
 
             <section class="mb-3 break-inside-avoid">
               <header>
-                <h3 class="text-lg font-semibold text-gray-700 leading-snugish">
+                <h3 class="text-lg font-semibold text-gray-700 leading-snugish mb-1.5">
                   Satori Analytics
                 </h3>
-                <p class="leading-normal text-md text-gray-650">
+                <p class="leading-normal text-md text-gray-650 mb-2.5">
                   September 2024 – March 2025 | Front End Engineer
                 </p>
               </header>
@@ -129,37 +145,34 @@
                     class="absolute -ml-3 sm:-ml-3.2 select-none transform -translate-y-px"
                     >›</span
                   >
-                  Designed and developed custom user interfaces tailored to
-                  individual client specifications, ensuring optimal user
-                  experience and business requirements alignment.
+                  Designed and built custom software interfaces to meet specific
+                  client needs, ensuring a smooth and efficient user experience.
                 </li>
                 <li class="mt-2.1 text-md text-gray-700 leading-normal">
                   <span
                     class="absolute -ml-3 sm:-ml-3.2 select-none transform -translate-y-px"
                     >›</span
                   >
-                  Participated in Agile/Scrum development cycles, collaborating
-                  cross-functionally with product managers, designers, and
-                  backend engineers to deliver robust, scalable solutions.
+                  Collaborated with a diverse team of professionals to deliver
+                  high-quality projects on schedule.
                 </li>
                 <li class="mt-2.1 text-md text-gray-700 leading-normal">
                   <span
                     class="absolute -ml-3 sm:-ml-3.2 select-none transform -translate-y-px"
                     >›</span
                   >
-                  Advanced my technical expertise in Angular framework through
-                  implementation of complex front-end architectures and modern
-                  development best practices.
+                  Maintained and improved complex software systems using modern
+                  technology standards.
                 </li>
               </ul>
             </section>
 
             <section class="mb-3 break-inside-avoid">
               <header>
-                <h3 class="text-lg font-semibold text-gray-700 leading-snugish">
+                <h3 class="text-lg font-semibold text-gray-700 leading-snugish mb-1.5">
                   Gaming Brotherhood
                 </h3>
-                <p class="leading-normal text-md text-gray-650">
+                <p class="leading-normal text-md text-gray-650 mb-2.5">
                   April – October 2023 | Web Developer Internship
                 </p>
               </header>
@@ -169,105 +182,95 @@
                     class="absolute -ml-3 sm:-ml-3.2 select-none transform -translate-y-px"
                     >›</span
                   >
-                  Gained comprehensive knowledge and practical skills in
-                  Angular, React, AWS and various development tools.
+                  Gained practical experience in modern software development and
+                  cloud technologies.
                 </li>
                 <li class="mt-2.1 text-md text-gray-700 leading-normal">
                   <span
                     class="absolute -ml-3 sm:-ml-3.2 select-none transform -translate-y-px"
                     >›</span
                   >
-                  Developed and maintained full-stack web applications (Angular,
-                  AWS) including weekly progress, chat, and job questionnaire
-                  webapps with diverse functionalities.
+                  Developed and maintained internal digital tools to improve
+                  team workflow and communication.
                 </li>
                 <li class="mt-2.1 text-md text-gray-700 leading-normal">
                   <span
                     class="absolute -ml-3 sm:-ml-3.2 select-none transform -translate-y-px"
                     >›</span
                   >
-                  Expanded knowledge of software testing methodologies through
-                  TDD and BDD, creating unit and integration tests.
+                  Conducted rigorous quality testing to ensure software reliability
+                  and performance.
+                </li>
+              </ul>
+            </section>
+
+            <section class="mb-3 break-inside-avoid">
+              <header>
+                <h3 class="text-lg font-semibold text-gray-700 leading-snugish mb-1.5">
+                  CSM L.T.D (Limited Liability)
+                </h3>
+                <p class="leading-normal text-md text-gray-650">
+                  March 2021 – December 2021 | Assistant Engineer
+                </p>
+                <!-- Optional location line if consistent with style, otherwise omit or combine -->
+                <p class="leading-normal text-md text-gray-500 italic mb-2.5">
+                  Santorini, Greece
+                </p>
+              </header>
+              <ul class="">
+                <li class="mt-2.1 text-md text-gray-700 leading-normal">
+                  <span
+                    class="absolute -ml-3 sm:-ml-3.2 select-none transform -translate-y-px"
+                    >›</span
+                  >
+                  Electrical & Mechanical: Assisted in room
+                  lighting installations, electrical wire panel maintenance, and
+                  structural planning support.
+                </li>
+                <li class="mt-2.1 text-md text-gray-700 leading-normal">
+                  <span
+                    class="absolute -ml-3 sm:-ml-3.2 select-none transform -translate-y-px"
+                    >›</span
+                  >
+                  Plumbing & Infrastructure: Executed sewer
+                  line and drainage installations, water supply systems, and
+                  supported air conditioning and water heating maintenance.
+                </li>
+                <li class="mt-2.1 text-md text-gray-700 leading-normal">
+                  <span
+                    class="absolute -ml-3 sm:-ml-3.2 select-none transform -translate-y-px"
+                    >›</span
+                  >
+                  Performed general construction tasks and insured infrastructure
+                  maintenance for hotel complexes.
+                </li>
+              </ul>
+            </section>
+
+            <section class="mb-3 break-inside-avoid">
+              <header>
+                <h3 class="text-lg font-semibold text-gray-700 leading-snugish mb-1.5">
+                  Freelance DJ
+                </h3>
+                <p class="leading-normal text-md text-gray-650 mb-2.5">
+                  June 2014 – September 2014
+                </p>
+              </header>
+              <ul class="">
+                <li class="mt-2.1 text-md text-gray-700 leading-normal">
+                  <span
+                    class="absolute -ml-3 sm:-ml-3.2 select-none transform -translate-y-px"
+                    >›</span
+                  >
+                  Curated music and managed event atmosphere for diverse audiences.
+                  Demonstrated strong communication skills by interacting with
+                  clients to tailor the experience to their preferences.
                 </li>
               </ul>
             </section>
           </section>
 
-          <section class="mt-6 first:mt-0">
-            <!-- To keep in the same column -->
-            <div class="break-inside-avoid">
-              <h2
-                class="mb-3 font-bold tracking-widest text-sm2 text-gray-550 print:font-normal"
-              >
-                KEY PROJECTS
-              </h2>
 
-              <section class="mb-3 break-inside-avoid">
-                <header>
-                  <h3
-                    class="text-lg font-semibold text-gray-700 leading-snugish"
-                  >
-                    Weekly Progress Application
-                  </h3>
-                </header>
-                <p class="mt-2.1 text-md text-gray-700 leading-normal">
-                  Developed a full-stack application for tracking weekly
-                  progress using Angular frontend and AWS backend (API Gateway,
-                  Lambda, DynamoDB, EventBridge). Implemented automated Slack
-                  notifications and data visualization charts.
-                </p>
-              </section>
-
-              <section class="mb-3 break-inside-avoid">
-                <header>
-                  <h3
-                    class="text-lg font-semibold text-gray-700 leading-snugish"
-                  >
-                    Job Questionnaire Application
-                  </h3>
-                </header>
-                <p class="mt-2.1 text-md text-gray-700 leading-normal">
-                  Built an interactive testing platform integrating ChatGPT API
-                  with screen recording capabilities (MediaStream/MediaRecorder)
-                  and automated S3 uploads. Architected the solution using
-                  Angular and comprehensive AWS services.
-                </p>
-              </section>
-
-              <section class="mb-3 break-inside-avoid">
-                <header>
-                  <h3
-                    class="text-lg font-semibold text-gray-700 leading-snugish"
-                  >
-                    ChatGPT Interface & Unit Testing Suite
-                  </h3>
-                </header>
-                <p class="mt-2.1 text-md text-gray-700 leading-normal">
-                  Designed a custom ChatGPT frontend featuring advanced settings
-                  and chat history management. Created comprehensive Jest
-                  testing suite for educational platform achieving 75%+ coverage
-                  across multiple components.
-                </p>
-              </section>
-
-              <section class="mb-3 break-inside-avoid">
-                <header>
-                  <h3
-                    class="text-lg font-semibold text-gray-700 leading-snugish"
-                  >
-                    Receipt Data Extraction Application
-                  </h3>
-                </header>
-                <p class="mt-2.1 text-md text-gray-700 leading-normal">
-                  Built a full-stack application for automated receipt data
-                  extraction using React frontend and Django REST Framework
-                  backend. Integrated online AI API for optical character
-                  recognition and data parsing, enabling users to upload receipt
-                  images and extract structured financial data.
-                </p>
-              </section>
-            </div>
-          </section>
 
           <section class="mt-6 first:mt-0">
             <!-- To keep in the same column -->
@@ -320,17 +323,17 @@
                   <li
                     class="px-2.5 mr-1.6 mb-1.6 text-base text-gray-750 print:bg-white print:border-inset bg-gray-200"
                   >
-                    C
+                    Communicative
                   </li>
                   <li
                     class="px-2.5 mr-1.6 mb-1.6 text-base text-gray-750 print:bg-white print:border-inset bg-gray-200"
                   >
-                    Java
+                    Quick Learner
                   </li>
                   <li
                     class="px-2.5 mr-1.6 mb-1.6 text-base text-gray-750 print:bg-white print:border-inset bg-gray-200"
                   >
-                    Python
+                    Programming
                   </li>
                 </ul>
               </div>
