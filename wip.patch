@@ -1,0 +1,187 @@
+Subject: [PATCH] wip
+---
+Index: docs/index.html
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/docs/index.html b/docs/index.html
+--- a/docs/index.html	(revision c94c3c05b1cfae989b9bc1f7417a7ea8e6d64f4e)
++++ b/docs/index.html	(revision feb92e0a23b6bdc58ab240719bae284b1a44d65e)
+@@ -37,9 +37,14 @@
+               </div>
+               <div class="text-center initial">VG</div>
+             </div>
+-            <h1 class="text-2xl font-semibold text-gray-750 pb-px">
+-              Antonis Vasilakos-Gerakarakos
+-            </h1>
++            <div>
++              <h1 class="text-2xl font-semibold text-gray-750 pb-px">
++                Antonis Vasilakos-Gerakarakos
++              </h1>
++              <p class="mt-1 leading-normal text-md text-gray-650">
++                Software Engineer · Full-Stack
++              </p>
++            </div>
+           </header>
+ 
+           <section class="first:mt-0">
+@@ -64,14 +69,27 @@
+                   </li>
+ 
+                   <li class="mt-1.5 leading-normal text-gray-700 text-md">
+-                    Nikaia, Greece
++                    <a
++                      href="https://www.linkedin.com/in/antonios-vasilakos-gerakarakos-569299204/"
++                      class="group"
++                    >
++                      linkedin.com/in/antonios-vasilakos-gerakarakos
++                      <span
++                        class="inline-block text-gray-550 print:text-black font-normal group-hover:text-gray-700 transition duration-100 ease-in"
++                        >↗</span
++                      >
++                    </a>
+                   </li>
++
+                   <li class="mt-1.5 leading-normal text-gray-700 text-md">
+                     tony.vasg@gmail.com
+                   </li>
+                   <li class="mt-1.5 leading-normal text-gray-700 text-md">
+                     +30 6978315464
+                   </li>
++                  <li class="mt-1.5 leading-normal text-gray-700 text-md">
++                    Greece · EU Citizen
++                  </li>
+                 </ul>
+               </section>
+             </div>
+@@ -92,14 +110,14 @@
+ 
+               <section class="mb-3 break-inside-avoid">
+                 <p class="mt-2.1 text-md text-gray-700 leading-normal">
+-                  A highly motivated and skilled software engineer with solid
+-                  foundations in web development. My academic journey at the
+-                  University of Peloponnese, introduced me to a variety of
+-                  programming languages. Beyond my formal education, I
+-                  independently acquired knowledge in various frameworks and
+-                  development methodologies. I am eager to apply my skills and
+-                  experience to contribute meaningfully to a dynamic and
+-                  growth-oriented company.
++                  I got into engineering for the building, and stayed for the
++                  people I get to build with. So far I've worked across the
++                  stack   Angular on the front, Python/Flask and cloud
++                  infrastructure behind it   and I keep gravitating toward
++                  backend and deployment work. I'm still early in my career and
++                  I treat that as a feature: I learn fast, ask questions, and
++                  care a lot about getting things right. I'd love to do that as
++                  part of a team.
+                 </p>
+               </section>
+             </div>
+@@ -129,18 +147,19 @@
+                     class="absolute -ml-3 sm:-ml-3.2 select-none transform -translate-y-px"
+                     >›</span
+                   >
+-                  Gained knowledge and hands-on experience in
+-                  <strong>Networking</strong> and <strong>5G networks</strong>,
+-                  including core concepts and real-world connectivity workflows.
++                  Worked hands-on with <strong>Networking</strong> and
++                  <strong>5G networks</strong>, implementing real-world
++                  connectivity workflows and core infrastructure concepts.
+                 </li>
+                 <li class="mt-2.1 text-md text-gray-700 leading-normal">
+                   <span
+                     class="absolute -ml-3 sm:-ml-3.2 select-none transform -translate-y-px"
+                     >›</span
+                   >
+-                  Gained practical experience with
+-                  <strong>Kubernetes</strong> and <strong>Cybersecurity</strong>
+-                  practices in modern infrastructure environments.
++                  Deployed and managed containerized services on
++                  <strong>Kubernetes</strong>, applying
++                  <strong>Cybersecurity</strong> hardening practices across
++                  modern infrastructure environments.
+                 </li>
+                 <li class="mt-2.1 text-md text-gray-700 leading-normal">
+                   <span
+@@ -211,9 +230,9 @@
+                     class="absolute -ml-3 sm:-ml-3.2 select-none transform -translate-y-px"
+                     >›</span
+                   >
+-                  Gained comprehensive knowledge and practical skills in
+-                  <strong>Angular</strong>, <strong>React</strong>,
+-                  <strong>AWS</strong> and various development tools.
++                  Delivered web features across <strong>Angular</strong>,
++                  <strong>React</strong>, and <strong>AWS</strong>, ramping
++                  quickly on the team's tooling and development workflow.
+                 </li>
+                 <li class="mt-2.1 text-md text-gray-700 leading-normal">
+                   <span
+@@ -413,33 +432,48 @@
+                   <li
+                     class="px-2.5 mr-1.6 mb-1.6 text-base text-gray-750 print:bg-white print:border-inset bg-gray-200"
+                   >
++                    Python
++                  </li>
++                  <li
++                    class="px-2.5 mr-1.6 mb-1.6 text-base text-gray-750 print:bg-white print:border-inset bg-gray-200"
++                  >
+                     Java
+                   </li>
+                   <li
+                     class="px-2.5 mr-1.6 mb-1.6 text-base text-gray-750 print:bg-white print:border-inset bg-gray-200"
+                   >
+-                    Python
++                    Angular
+                   </li>
+                   <li
+                     class="px-2.5 mr-1.6 mb-1.6 text-base text-gray-750 print:bg-white print:border-inset bg-gray-200"
+                   >
+-                    AWS
++                    React
+                   </li>
+                   <li
+                     class="px-2.5 mr-1.6 mb-1.6 text-base text-gray-750 print:bg-white print:border-inset bg-gray-200"
+                   >
+-                    React
++                    Flask
++                  </li>
++                  <li
++                    class="px-2.5 mr-1.6 mb-1.6 text-base text-gray-750 print:bg-white print:border-inset bg-gray-200"
++                  >
++                    Django
+                   </li>
+                   <li
+                     class="px-2.5 mr-1.6 mb-1.6 text-base text-gray-750 print:bg-white print:border-inset bg-gray-200"
+                   >
+-                    Angular
++                    AWS
+                   </li>
+                   <li
+                     class="px-2.5 mr-1.6 mb-1.6 text-base text-gray-750 print:bg-white print:border-inset bg-gray-200"
+                   >
+                     Kubernetes
+                   </li>
++                  <li
++                    class="px-2.5 mr-1.6 mb-1.6 text-base text-gray-750 print:bg-white print:border-inset bg-gray-200"
++                  >
++                    Git
++                  </li>
+                 </ul>
+               </div>
+             </section>
+@@ -456,12 +490,12 @@
+                   <li
+                     class="px-2.5 mr-1.6 mb-1.6 text-base text-gray-750 print:bg-white print:border-inset bg-gray-200"
+                   >
+-                    Greek
++                    Greek — Native
+                   </li>
+                   <li
+                     class="px-2.5 mr-1.6 mb-1.6 text-base text-gray-750 print:bg-white print:border-inset bg-gray-200"
+                   >
+-                    English
++                    English — Fluent (C1)
+                   </li>
+                 </ul>
+               </div>

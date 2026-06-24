@@ -1,0 +1,81 @@
+diff a/docs/index.html b/docs/index.html	(rejected hunks)
+@@ -37,9 +37,14 @@
+               </div>
+               <div class="text-center initial">VG</div>
+             </div>
+-            <h1 class="text-2xl font-semibold text-gray-750 pb-px">
+-              Antonis Vasilakos-Gerakarakos
+-            </h1>
++            <div>
++              <h1 class="text-2xl font-semibold text-gray-750 pb-px">
++                Antonis Vasilakos-Gerakarakos
++              </h1>
++              <p class="mt-1 leading-normal text-md text-gray-650">
++                Software Engineer · Full-Stack
++              </p>
++            </div>
+           </header>
+ 
+           <section class="first:mt-0">
+@@ -92,14 +110,14 @@
+ 
+               <section class="mb-3 break-inside-avoid">
+                 <p class="mt-2.1 text-md text-gray-700 leading-normal">
+-                  A highly motivated and skilled software engineer with solid
+-                  foundations in web development. My academic journey at the
+-                  University of Peloponnese, introduced me to a variety of
+-                  programming languages. Beyond my formal education, I
+-                  independently acquired knowledge in various frameworks and
+-                  development methodologies. I am eager to apply my skills and
+-                  experience to contribute meaningfully to a dynamic and
+-                  growth-oriented company.
++                  I got into engineering for the building, and stayed for the
++                  people I get to build with. So far I've worked across the
++                  stack   Angular on the front, Python/Flask and cloud
++                  infrastructure behind it   and I keep gravitating toward
++                  backend and deployment work. I'm still early in my career and
++                  I treat that as a feature: I learn fast, ask questions, and
++                  care a lot about getting things right. I'd love to do that as
++                  part of a team.
+                 </p>
+               </section>
+             </div>
+@@ -129,18 +147,19 @@
+                     class="absolute -ml-3 sm:-ml-3.2 select-none transform -translate-y-px"
+                     >›</span
+                   >
+-                  Gained knowledge and hands-on experience in
+-                  <strong>Networking</strong> and <strong>5G networks</strong>,
+-                  including core concepts and real-world connectivity workflows.
++                  Worked hands-on with <strong>Networking</strong> and
++                  <strong>5G networks</strong>, implementing real-world
++                  connectivity workflows and core infrastructure concepts.
+                 </li>
+                 <li class="mt-2.1 text-md text-gray-700 leading-normal">
+                   <span
+                     class="absolute -ml-3 sm:-ml-3.2 select-none transform -translate-y-px"
+                     >›</span
+                   >
+-                  Gained practical experience with
+-                  <strong>Kubernetes</strong> and <strong>Cybersecurity</strong>
+-                  practices in modern infrastructure environments.
++                  Deployed and managed containerized services on
++                  <strong>Kubernetes</strong>, applying
++                  <strong>Cybersecurity</strong> hardening practices across
++                  modern infrastructure environments.
+                 </li>
+                 <li class="mt-2.1 text-md text-gray-700 leading-normal">
+                   <span
+@@ -211,9 +230,9 @@
+                     class="absolute -ml-3 sm:-ml-3.2 select-none transform -translate-y-px"
+                     >›</span
+                   >
+-                  Gained comprehensive knowledge and practical skills in
+-                  <strong>Angular</strong>, <strong>React</strong>,
+-                  <strong>AWS</strong> and various development tools.
++                  Delivered web features across <strong>Angular</strong>,
++                  <strong>React</strong>, and <strong>AWS</strong>, ramping
++                  quickly on the team's tooling and development workflow.
+                 </li>
+                 <li class="mt-2.1 text-md text-gray-700 leading-normal">
+                   <span
